@@ -75,6 +75,12 @@ branch)** and the loader's `sdk/imconfig_game.h`. Another version can crash the 
 - `src/cv_ui.cpp`: the menu and the keyboard / controller bindings.
 - `sdk/`: the Dirt Town Mod Loader's SDK headers (`modloader.h`, `paper.h`, `imconfig_game.h`), MIT, by veilednet.
 
+## AI disclosure
+
+This mod was made with the help of AI (Anthropic's Claude), which assisted with writing the code, the menu and this
+README. It was directed and tested in game by SmackTheJack427. As with any mod, use it at your own risk and report
+anything that goes wrong in the repository's Issues.
+
 ## Licence
 
 Cab View is MIT-licensed (see `LICENSE`). It includes Dear ImGui (MIT, Omar Cornut) and the Dirt Town Mod Loader SDK
