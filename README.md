@@ -58,23 +58,6 @@ button) avoids doing the game's own action at the same time.
 Everything is saved to `mod_configs\cab_view.ini` as you change it and works at once. You can edit that file by hand as
 well; **Reset all to defaults** in the menu puts everything back.
 
-## Building
-
-The release `cab_view.dll` is in `cab_view/`. To build it yourself (any OS, with [zig](https://ziglang.org) through
-`pip install ziglang`):
-
-```
-git clone --depth 1 --branch v1.92.9-docking https://github.com/ocornut/imgui.git third_party/imgui-1.92.9-docking
-./build.sh
-```
-
-The menu draws in the game's own Dear ImGui context, so it must be built with **exactly Dear ImGui 1.92.9 (docking
-branch)** and the loader's `sdk/imconfig_game.h`. Another version can crash the game.
-
-- `src/cab_view.c`: the camera: finds the cab's own axes and moves the game's eye each frame.
-- `src/cv_ui.cpp`: the menu and the keyboard / controller bindings.
-- `sdk/`: the Dirt Town Mod Loader's SDK headers (`modloader.h`, `paper.h`, `imconfig_game.h`), MIT, by veilednet.
-
 ## AI disclosure
 
 This mod was made with the help of AI (Anthropic's Claude), which assisted with writing the code, the menu and this
