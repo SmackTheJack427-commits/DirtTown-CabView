@@ -1,0 +1,112 @@
+# Cab View: move your head around inside a machine's cab with your own keys.
+# Installed as mods\cab_view\ with cab_view.dll next to this file. Needs the Dirt Town Mod Loader 4.1 or later.
+# Made for Dirt Town 0.2.0 game id d92831bb5c11: on another game build the loader leaves it off.
+name = "Cab View"
+version = "2.5"
+author = "SmackTheJack427"
+description = "Move the cab camera left, right, forward, back, up and down from the seat to see more. Ctrl+End opens its menu: set a keyboard key and a controller button (or two together) for every action, the speed and the reach. Only changes your own view."
+loader = "4.1"
+enabled = true
+game = ["d92831bb5c11"]
+needs = ["cab_view.dll"]
+events = ["camera", "frame"]
+
+[[setting]]
+name = "left"
+default = "Ctrl+Left"
+help = "Moves your head to the left while held."
+
+[[setting]]
+name = "right"
+default = "Ctrl+Right"
+help = "Moves your head to the right while held."
+
+[[setting]]
+name = "forward"
+default = "Ctrl+Up"
+help = "Moves your head forward while held."
+
+[[setting]]
+name = "back"
+default = "Ctrl+Down"
+help = "Moves your head back while held."
+
+[[setting]]
+name = "up"
+default = "Ctrl+PageUp"
+help = "Moves your head up while held."
+
+[[setting]]
+name = "down"
+default = "Ctrl+PageDown"
+help = "Moves your head down while held."
+
+[[setting]]
+name = "reset"
+default = "Ctrl+Home"
+help = "Puts your head back where the seat has it. Face straight ahead when you press it: that becomes the cab's forward."
+
+[[setting]]
+name = "menu"
+default = "Ctrl+End"
+help = "Opens and closes Cab View's menu, where you set every key and controller button."
+
+[[setting]]
+name = "pad left"
+default = "none"
+help = "Controller: moves your head left while held. One button or two together, like LB+DPadLeft (set it in the menu)."
+
+[[setting]]
+name = "pad right"
+default = "none"
+help = "Controller: moves your head right while held."
+
+[[setting]]
+name = "pad forward"
+default = "none"
+help = "Controller: moves your head forward while held."
+
+[[setting]]
+name = "pad back"
+default = "none"
+help = "Controller: moves your head back while held."
+
+[[setting]]
+name = "pad up"
+default = "none"
+help = "Controller: moves your head up while held."
+
+[[setting]]
+name = "pad down"
+default = "none"
+help = "Controller: moves your head down while held."
+
+[[setting]]
+name = "pad reset"
+default = "none"
+help = "Controller: puts your head back where the seat has it."
+
+[[setting]]
+name = "pad menu"
+default = "none"
+help = "Controller: opens and closes Cab View's menu."
+
+[[setting]]
+name = "speed"
+default = "0.6"
+help = "How fast your head moves, in metres a second (0.1 to 3)."
+
+[[setting]]
+name = "reach"
+default = "2.5"
+help = "How far your head may go from the seat in each direction, in metres (0.1 to 5)."
+
+[[setting]]
+name = "keep"
+default = "true"
+help = "true: your head stays where you put it when you get out and into another machine. false: it goes back to the seat when you get out."
+
+[[setting]]
+name = "every view"
+default = "true"
+help = "true: your head offset applies in every camera view of the machine, including the game's own first-person views outside the cab. false: only in the cab view from the seat."
